@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@300;400;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0F0F11;
+  --color-on-background: #E0E0E0;
+  
+  --color-surface: #1A1A1C;
+  --color-on-surface: #E0E0E0;
+  --color-on-surface-variant: #8A8A8E;
+  
+  --color-surface-dim: #131315;
+  --color-surface-bright: #242426;
+  --color-surface-container-lowest: #050506;
+  --color-surface-container-low: #141416;
+  --color-surface-container: #1D1D20;
+  --color-surface-container-high: #262629;
+  --color-surface-container-highest: #303034;
+  
+  --color-primary: #FF3E00;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #330D00;
+  --color-on-primary-container: #FFD9CC;
+  
+  --color-secondary: #FF3E00;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #4C1200;
+  --color-on-secondary-container: #FFCCBF;
+  
+  --color-tertiary: #0A0A0B;
+  --color-on-tertiary: #FFFFFF;
+  
+  --color-outline: #2E2E32;
+  --color-outline-variant: rgba(255, 255, 255, 0.1);
+  --color-error: #FF3B30;
+  --color-on-error: #FFFFFF;
+
+  --font-sans: "Inter", "Noto Sans JP", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif JP", "Cinzel", "Georgia", serif;
+  --font-body-md: "Noto Sans JP", sans-serif;
+  --font-label-sm: "JetBrains Mono", "Inter", sans-serif;
+  --font-headline-lg-mobile: "Inter", sans-serif;
+  --font-headline-md: "Inter", sans-serif;
+  --font-headline-lg: "Inter", sans-serif;
+  --font-display-xl: "Inter", sans-serif;
+}
+
+.grid-bg {
+  background-image: 
+    linear-gradient(to right, rgba(255, 62, 0, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 62, 0, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+.blueprint-node {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.blueprint-node:hover {
+  transform: scale(1.05);
+  background-color: var(--color-surface-container-high);
+}
+
+.step-arrow::after {
+  content: '→';
+  position: absolute;
+  right: -2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(255, 255, 255, 0.15);
+  font-size: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .step-arrow::after { display: none; }
+}
+

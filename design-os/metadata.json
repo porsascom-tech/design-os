@@ -1,0 +1,6 @@
+{
+  "name": "PORSAS design | Design OS",
+  "description": "デザインは、つくる時代から、企業を動かす時代へ。PORSAS designが提案する次世代のデザイン基盤「Design OS」の紹介と導入支援プラットフォーム。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
